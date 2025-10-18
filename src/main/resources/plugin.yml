@@ -1,0 +1,4 @@
+name: VitalEvents
+version: '1.0-SNAPSHOT'
+main: com.vitaldev.events.Events
+api-version: '1.21'

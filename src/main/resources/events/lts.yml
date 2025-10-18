@@ -1,0 +1,72 @@
+lts:
+  signup-times:
+    - 240
+    - 180
+    - 120
+    - 60
+    - 30
+    - 20
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+  event-length: 1200
+  arena:
+    world: 'world_lts'
+    border-size: 100
+    locations:
+      - '1:7:0'
+      - '0:7:2'
+      - '3:7:0'
+  allowed-commands:
+    - '/lts'
+    - '/event'
+  rewards:
+    - 'eco give {PLAYER} 100'
+  kit:
+    armor:
+      helmet:
+        name: 'lts Helmet'
+        material: DIAMOND_HELMET
+        lore: []
+        enchants:
+          - "protection:4"
+          - "unbreaking:3"
+      chestplate:
+        name: 'lts Chest'
+        material: DIAMOND_CHESTPLATE
+        lore: []
+        enchants:
+          - "protection:4"
+          - "unbreaking:3"
+      leggings:
+        name: 'lts Legs'
+        material: DIAMOND_LEGGINGS
+        lore: []
+        enchants:
+          - "protection:4"
+          - "unbreaking:3"
+      boots:
+        name: 'lts Boots'
+        material: DIAMOND_BOOTS
+        lore: []
+        enchants:
+          - "protection:4"
+          - "unbreaking:3"
+    items:
+      0:
+        name: 'lts SWORD'
+        material: DIAMOND_SWORD
+        amount: 1
+        lore: []
+        enchants:
+          - "sharpness:5"
+          - "unbreaking:3"
+      1:
+        name: '{DEFAULT-NAME}'
+        material: ENDER_PEARL
+        amount: 16
+        lore: []
+        enchants: []

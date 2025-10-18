@@ -1,0 +1,72 @@
+events:
+  server-spawn:
+    location:
+      x: 0
+      y: 60
+      z: 0
+      world: 'world'
+  timezone: "America/New_York"
+  lobby:
+    wait-time: 300 #seconds
+    location:
+      x: 0
+      y: 10
+      z: 0
+      world: 'world_lobby'
+  discord:
+    enabled: true
+    channel: ''
+    title: ''
+    message: ''
+  menu:
+    title: "Events"
+    size: 54
+    filler:
+      type: BORDER
+      material: BLACK_STAINED_GLASS_PANE
+      name: ""
+      amount: 1
+      lore:
+        - ""
+      glow: true
+    events:
+      KOTH:
+        enabled: true
+        material: DIAMOND_SWORD
+        name: ""
+        lore:
+          - ""
+        amount: 1
+        glow: true
+  schedule:
+    citadel:
+      enabled: true
+      start-times:
+        - "18:00"
+    conquest:
+      enabled: true
+      start-times:
+        - "20:00"
+    dtc:
+      enabled: false
+      start-times:
+        - "22:00"
+    envoy:
+      enabled: false
+      start-times:
+        - "15:30"
+    lms:
+      enabled: true
+      start-times:
+        - "00:00"
+        - "06:00"
+        - "12:00"
+        - "18:00"
+    lts:
+      enabled: false
+      start-times:
+        - "22:30"
+    meteor:
+      enabled: false
+      start-times:
+        - "00:00"

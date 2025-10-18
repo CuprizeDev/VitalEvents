@@ -1,0 +1,116 @@
+dtc:
+  flare-item:
+    material: REDSTONE_TORCH
+    name: '&b&lDTC Flare'
+    lore:
+      - ""
+      - ""
+      - ""
+    glow: true
+  start-times:
+    - 240
+    - 180
+    - 120
+    - 60
+    - 30
+    - 20
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+  event-length: 1200
+  location:
+    x: 0
+    y: 10
+    z: 0
+    world: 'world'
+  block-type: BEACON
+  durability: 500
+  hologram:
+    - '&4&lCore Block'
+    - '&7Durability: &4{DURABILITY}'
+    - '&7Phase: 1'
+  phases:
+    1:
+      defenses:
+        d1:
+          type: COLLAPSE
+          radius: 12.5
+          block-type: COAL_BLOCK
+          potion-effects:
+            - CONFUSION:1:150
+          cooldown: 10
+        d2:
+          type: CURSE
+          trigger-radius: 15
+          effects:
+            potion:
+              - type: WITHER
+                level: 1
+                duration: 100
+              - type: SLOW
+                level: 2
+                duration: 60
+            particles:
+              type: SOUL
+              count: 10
+        d3:
+          type: MOBS
+          mob: 'MYTHICMOBS:SPIDER'
+          particles:
+            type: SMOKE_LARGE
+            count: 8
+          locations:
+            - '0:70:0'
+            - '0:70:0'
+            - '0:70:0'
+        d4:
+          type: PUSH
+          trigger-radius: 15
+          amount: 20
+          cooldown: 30
+          effects:
+            particles:
+              type: EXPLOSION_NORMAL
+              count: 15
+    2:
+      durability: 400
+      defenses:
+        d1:
+          type: COLLAPSE
+          do-portal-effect: true
+          radius: 12.5
+          block-type: COAL_BLOCK
+          potion-effects:
+            - CONFUSION:1:150
+          length: 100
+          chance: 100.0
+          activation-message: ''
+    3:
+      durability: 250
+      defenses:
+        d1:
+          type: COLLAPSE
+          do-portal-effect: true
+          radius: 12.5
+          block-type: COAL_BLOCK
+          potion-effects:
+            - CONFUSION:1:150
+          length: 100
+          chance: 100.0
+          activation-message: ''
+    4:
+      durability: 100
+      defenses:
+        d1:
+          type: CONCUSS
+          radius: 25
+          potion-effects:
+            - CONFUSION:1:30
+          damage-amount: 2
+          activation-message: ''
+          activation-time: 15
+  rewards:
+    - 'eco give {PLAYER} 100'
